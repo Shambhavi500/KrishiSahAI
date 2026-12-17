@@ -90,7 +90,6 @@ Thumbs.db
 # dataconnect generated files
 .dataconnect
 firebase.js
-firebase.ts
 # Ignore large model files
 Backend/services/VoiceText/*.bin
 
