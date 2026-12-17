@@ -98,3 +98,6 @@ Backend/services/VoiceText/*.bin
 *.log
 backend_log.txt
 Backend/krishiai-58578-firebase-adminsdk-fbsvc-39a94d76cd.json
+
+# Runtime uploads (voice recordings, generated audio)
+Backend/uploads/
