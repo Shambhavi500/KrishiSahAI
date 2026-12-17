@@ -67,8 +67,8 @@ You will need the following before proceeding:
 ### 2.1 Clone the Repository
 
 ```bash
-git clone https://github.com/SanTiwari07/KrishiSahAI.git
-cd "KrishiSahAI TechFiesta"
+git clone https://github.com/Shambhavi500/KrishiSahAI.git
+cd KrishiSahAI
 ```
 
 ### 2.2 Directory Structure
